@@ -106,6 +106,8 @@ In Obsidian:
 ├── CLAUDE.md              # Vault operating instructions for Claude / LLM agents
 ├── PLUGINS.md             # Plugin install guide
 ├── SETUP.md               # This file
+├── README.md
+├── Index.md               # Vault dashboard (Dataview queries — pin this)
 ├── .gitignore
 ├── .obsidian/             # Obsidian config (mostly tracked)
 │   ├── app.json           # attachmentFolderPath = assets
@@ -121,6 +123,11 @@ In Obsidian:
 │   ├── meeting.md
 │   ├── decision.md
 │   └── wiki-topic-index.md
+├── Clients/               # one file per client (use entity template)
+├── Projects/              # one file per project
+├── Meetings/              # one file per call (use meeting template)
+├── Decisions/             # decision records (use decision template)
+├── SOPs/                  # standard operating procedures
 ├── raw/                   # input zone — clipped articles, research (immutable after compile)
 ├── wiki/                  # LLM-compiled knowledge base
 │   ├── _master-index.md   # entry point
@@ -133,8 +140,11 @@ In Obsidian:
 ├── assets/                # images
 ├── daily/                 # daily notes (auto)
 ├── Weekly/                # weekly notes (auto)
-└── SOPs/                  # standard operating procedures
+└── _Claude/               # optional — persistent LLM memory (if using a memory CLI)
+    └── Memory/
 ```
+
+Each `Clients/`, `Projects/`, `Meetings/`, `Decisions/` folder has its own `_README.md` explaining the convention for that folder.
 
 ## Plugin Config Reference
 

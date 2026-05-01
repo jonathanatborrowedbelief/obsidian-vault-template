@@ -9,10 +9,16 @@ Pattern: Karpathy LLM Wiki (raw → wiki → output, four verbs: clip / compile 
 - `wiki/` — LLM-compiled knowledge base (see Wiki System below)
 - `output/` — query results and generated reports
 - `templates/` — Templater templates (daily, entity, concept, source, meeting, decision, weekly, wiki-topic-index)
+- `Clients/` — one file per client (people / orgs you work with) — use `entity` template
+- `Projects/` — one file per project (active work, time-boxed or ongoing)
+- `Meetings/` — one file per call/meeting — use `meeting` template
+- `Decisions/` — architecture / business / personal decision records — use `decision` template
 - `SOPs/` — standard operating procedures (human-primary, LLM assists)
 - `daily/` — daily notes (auto-created by Periodic Notes)
 - `Weekly/` — weekly reviews (auto-created by Periodic Notes)
 - `assets/` — local images (downloaded by Local Images Plus + drag-drop attachments)
+- `_Claude/Memory/` — optional, for persistent LLM memory if you wire up a memory CLI (never edit directly)
+- `Index.md` — hand-built Dataview dashboard at vault root (pin it)
 
 ## Wiki System
 
