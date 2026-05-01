@@ -24,11 +24,33 @@ Karpathy LLM Wiki pattern + auto-backup + daily notes + Templater. Replicates a 
 
 ## Setup Steps
 
+### Fast path — automated bootstrap (recommended)
+
+```bash
+git clone https://github.com/jonathanatborrowedbelief/obsidian-vault-template.git ~/Obsidian
+cd ~/Obsidian
+git remote remove origin
+bash bootstrap.sh --create-repo my-obsidian-vault
+```
+
+`bootstrap.sh` will:
+1. Download the latest release of all 11 community plugins from GitHub directly into `.obsidian/plugins/`
+2. (Optional, with `--create-repo NAME`) Create a private GitHub repo via `gh` CLI and push
+3. Print verification steps
+
+Requires: `curl`, `unzip`, `jq` (`brew install jq` if missing) and optionally `gh` (`brew install gh && gh auth login`).
+
+After it runs, just open Obsidian → "Open folder as vault" → `~/Obsidian/`. Plugins load automatically — pre-written configs in `.obsidian/plugins/*/data.json` already match what we use.
+
+### Manual path
+
+If the bootstrap fails or you'd rather click through Obsidian's UI:
+
 ### 1. Clone this template
 
 ```bash
 # Clone into your preferred location
-git clone https://github.com/YOUR-USER/obsidian-vault-template.git ~/Obsidian
+git clone https://github.com/jonathanatborrowedbelief/obsidian-vault-template.git ~/Obsidian
 cd ~/Obsidian
 
 # Disconnect from this template — you'll set up your own remote next

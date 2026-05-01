@@ -7,10 +7,16 @@ Pre-configured Obsidian vault: Karpathy LLM Wiki pattern + auto-backup + daily n
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR-USER/obsidian-vault-template.git ~/Obsidian
+git clone https://github.com/jonathanatborrowedbelief/obsidian-vault-template.git ~/Obsidian
 cd ~/Obsidian && git remote remove origin
-# Open ~/Obsidian as a vault in Obsidian, install plugins from PLUGINS.md, hook up your own GitHub remote.
+bash bootstrap.sh --create-repo my-obsidian-vault
 ```
+
+`bootstrap.sh` downloads the latest release of all 11 plugins directly from GitHub, wires up your private backup repo, and prints verification steps. Then open `~/Obsidian/` as a vault in Obsidian — plugins load automatically.
+
+Requires `curl`, `unzip`, `jq`, and optionally `gh` for the repo creation step.
+
+Manual install path also documented in [SETUP.md](./SETUP.md).
 
 ## What's in the box
 
