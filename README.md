@@ -18,6 +18,18 @@ Requires `curl`, `unzip`, `jq`, and optionally `gh` for the repo creation step.
 
 Manual install path also documented in [SETUP.md](./SETUP.md).
 
+## Importing your Claude history
+
+Merge all your Anthropic Claude conversations, projects, and memories into the vault as a searchable second brain — see [scripts/CLAUDE_IMPORT_GUIDE.md](./scripts/CLAUDE_IMPORT_GUIDE.md).
+
+Quick version:
+```bash
+# Request export from claude.ai → Settings → Privacy → Export data
+# When email arrives, download the ZIP, then:
+python3 scripts/import_claude_export.py ~/Downloads/data-export-YYYY-MM-DD.zip
+# Then open the vault in Claude Code and run the compile prompt from the guide.
+```
+
 ## What's in the box
 
 - 11 community plugins pre-configured (Templater, Periodic Notes, Git, Local Images Plus, Dataview, Calendar, Tasks, QuickAdd, NLD, Omnisearch, Smart Connections)
